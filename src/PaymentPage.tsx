@@ -6,7 +6,7 @@ interface PaymentPageProps {
 }
 
 const INSTALLMENTS = [1, 2, 3]
-const AMOUNT = 1600
+const AMOUNT = 770
 
 export default function PaymentPage({ onBack }: PaymentPageProps) {
   const [installments, setInstallments] = useState(3)

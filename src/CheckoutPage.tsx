@@ -6,7 +6,7 @@ interface CheckoutPageProps {
   onNext: () => void
 }
 
-const AMOUNT = 1600
+const AMOUNT = 770
 const PLANET9_INSTALLMENTS = 3
 
 export default function CheckoutPage({ onNext }: CheckoutPageProps) {
@@ -78,9 +78,7 @@ export default function CheckoutPage({ onNext }: CheckoutPageProps) {
           {/* Items */}
           <div className="flex flex-col gap-2.5 text-xs mb-3">
             {[
-              { name: 'USB-ключ ЭЦП', qty: 1, price: '900.00' },
-              { name: 'Оплата госпошлины', qty: 1, price: '250.00' },
-              { name: 'Загранпаспорт (оформление)', qty: 1, price: '420.00' },
+              { name: 'Загранпаспорт (оформление)', qty: 1, price: '740.00' },
             ].map((item) => (
               <div key={item.name} className="flex items-start justify-between gap-3">
                 <div className="flex-1">
@@ -95,7 +93,7 @@ export default function CheckoutPage({ onNext }: CheckoutPageProps) {
           <div className="border-t border-dashed border-gray-300 pt-3 flex flex-col gap-1.5 text-[11px]">
             <div className="flex justify-between text-gray-500">
               <span>Subtotal</span>
-              <span className="tabular-nums">1,570.00</span>
+              <span className="tabular-nums">740.00</span>
             </div>
             <div className="flex justify-between text-gray-500">
               <span>Delivery</span>
