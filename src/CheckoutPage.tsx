@@ -78,9 +78,9 @@ export default function CheckoutPage({ onNext }: CheckoutPageProps) {
           {/* Items */}
           <div className="flex flex-col gap-2.5 text-xs mb-3">
             {[
-              { name: 'AirPods Pro 2', qty: 1, price: '1,200.00' },
-              { name: 'Silicone case', qty: 1, price: '250.00' },
-              { name: 'USB-C cable', qty: 2, price: '120.00' },
+              { name: 'USB-ключ ЭЦП', qty: 1, price: '900.00' },
+              { name: 'Оплата госпошлины', qty: 1, price: '250.00' },
+              { name: 'Загранпаспорт (оформление)', qty: 1, price: '420.00' },
             ].map((item) => (
               <div key={item.name} className="flex items-start justify-between gap-3">
                 <div className="flex-1">
